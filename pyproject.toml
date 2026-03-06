@@ -1,0 +1,26 @@
+[project]
+name = "toposplit"
+version = "0.1.0"
+description = "Split topographic 3D models into print-bed segments following contour lines"
+readme = "README.md"
+authors = [
+    { name = "Jacob Straszynski", email = "jacobstr@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "trimesh[easy]>=4.0",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "shapely>=2.0",
+    "typer>=0.12",
+    "rich>=13.0",
+    "matplotlib>=3.7",
+    "networkx>=3.0",
+]
+
+[project.scripts]
+toposplit = "toposplit.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
